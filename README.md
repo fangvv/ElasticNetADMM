@@ -26,7 +26,22 @@ Please check the datasets in the ElasticNetADMM\Source Code\数据集 folder.
 
 ## Citation
 
-Please visit the journal [webpage](http://jeit.ie.ac.cn/article/doi/10.11999/JEIT190739) for the citation information.
+If you find this work useful, please cite our paper:
+
+```bibtex
+@article{fang2020distributed,
+  title={面向物联网隐私数据分析的分布式弹性网络回归学习算法},
+  author={方维维 and 刘梦然 and 王云鹏 and 李阳阳 and 安竹林},
+  journal={电子与信息学报},
+  volume={42},
+  number={10},
+  pages={2403--2411},
+  year={2020},
+  doi={10.11999/JEIT190739}
+}
+```
+
+Please also refer to the journal [webpage](https://jeit.ac.cn/article/doi/10.11999/JEIT190739) for the official version.
 
 ## Contact
 
